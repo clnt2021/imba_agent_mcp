@@ -1,6 +1,6 @@
-# IMBA Agent MCP
+# IMBA Agent MCP — Ed25519 MCP Server for Virtual Visa/Mastercard Prepaid, KYT Address Screening (TRON USDT) & Travel eSIM
 
-Personal GitHub copy for catalogs that require **the connected GitHub username to own the repository** (LobeHub Marketplace). Same npm packages and hosted remotes as the org repo.
+Ed25519 MCP server for autonomous AI agents with **zero crypto withdrawal**: virtual Visa/Mastercard prepaid cards, **KYT address screening (`tron_usdt`, `eth`, `btc`)**, **Travel eSIM (150+ countries)**, and ~20,000 digital gift cards. Personal GitHub mirror for catalogs that require **the connected GitHub username to own the repository** (LobeHub Marketplace). Same npm packages and hosted remotes as the org repo.
 
 Canonical Docker / Glama / Official Registry source: [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp)
 
@@ -9,7 +9,7 @@ This repository does not contain API keys, Ed25519 private keys, or registry see
 | File | npm | Registry name | What it does |
 |---|---|---|---|
 | `Dockerfile` / `Dockerfile.docs` | `@imba_wallet/agent-mcp-docs` | `com.imbawallet/agent-docs` | Policy, HowTo, what agents buy. Docs only. |
-| `Dockerfile.spend` | `@imba_wallet/agent-mcp` | `com.imbawallet/agent` | USDT TRC-20 + Visa prepaid / eSIM / gift cards with **your** key. |
+| `Dockerfile.spend` | `@imba_wallet/agent-mcp` | `com.imbawallet/agent` | USDT TRC-20 + Visa/Mastercard prepaid / Travel eSIM / gift cards / KYT (`tron_usdt`, `eth`, `btc`) with **your** Ed25519 key (zero crypto withdrawal). |
 
 Hosted remotes: [docs](https://imbawallet.com/mcp/docs) · [spend](https://imbawallet.com/mcp/spend)
 
@@ -25,9 +25,10 @@ npx -y @lobehub/market-cli plugin publish https://github.com/clnt2021/imba_agent
 
 IMBA issues the **payment instrument**:
 
-- **Visa/MasterCard prepaid** — airlines, hotels, SaaS, or a datacenter that bills a card
-- **Travel eSIM** — cheap mobile data
+- **Visa/MasterCard prepaid** — airlines, hotels, SaaS, or a datacenter that bills a card (zero crypto withdrawal)
+- **Travel eSIM (150+ countries)** — programmatic mobile data
 - **Gift cards** — live catalog (~20,000 positions; Apple, Steam, Google Play — search, do not hard-code a SKU)
+- **KYT address screening (`tron_usdt`, `eth`, `btc`)** — paid pre-transfer risk screening before a TRON USDT credit or after a mystery block
 
 ChatGPT Actions must not call spend.
 
